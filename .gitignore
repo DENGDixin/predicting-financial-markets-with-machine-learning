@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local Python / tool state
+.python-version
+.cache/
+
+# Editor files
+.vscode/
+
+# Local data and package snapshots
+data/
+fin_ml_packages.txt
