@@ -8,7 +8,7 @@ This repository contains my course project for intraday cryptocurrency cross-sec
 
 `v1` is the current reproducible baseline version.
 
-- Validation Sharpe: `21.9`
+- Validation Sharpe: `21.84`
 - Main notebook: `Notebooks/project_v1.ipynb`
 - Active targets in this version: `raw_1h` and `demean_1h`
 - Active model used for the reported result: `Ridge(alpha=200.0)`
